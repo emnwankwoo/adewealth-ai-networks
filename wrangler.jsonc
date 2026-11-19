@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "adewealth-ai-networks",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": { "enabled": true }
+  // Secrets (set in the Cloudflare dashboard or with `npx wrangler secret put NAME`):
+  //   SUPABASE_URL         e.g. https://abcd1234.supabase.co
+  //   SUPABASE_SECRET_KEY  Supabase secret key (sb_secret_...) — never commit this
+}
